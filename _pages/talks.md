@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /talks/
-title: Talks
+title: CONFERENCES AND TALKS
 nav: true
 nav_order: 5
 ---
@@ -17,7 +17,7 @@ nav_order: 5
 
 ## Unstable: understanding the parabolic-parabolic Keller-Segel (Without talk)
    - **Location:** Paris (France)
-   - **Date:** November 12 \& 13, 2026.
+   - **Date:** November 12-13, 2026.
 
 ## Journée de rentrée du laboratoire AGM - CY Cergy Paris Université
    - **Location:** Cergy-Pontoise (France)
