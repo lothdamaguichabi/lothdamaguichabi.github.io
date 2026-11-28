@@ -9,9 +9,6 @@ nav_order: 5
    - **Location:** Champs-sur-Marne (France)
    - **Date:** March 2-4, 2026.
 
-## Journée des doctorantes et doctorants du LAGA et département de mathématiques
-   - **Location:** Villetaneuse (France)
-   - **Date:** February 19, 2026.
      
 ## [Séminaire MAC-IMT](https://indico.math.cnrs.fr/category/535/)
    - **Location:** Toulouse (France)
