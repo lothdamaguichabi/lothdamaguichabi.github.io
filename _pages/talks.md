@@ -5,26 +5,6 @@ title: Conferences and talks
 nav: true
 nav_order: 5
 ---
-
-## Advances in Analysis in Nice
-   - **Location:** Nice (France)
-   - **Date:** December 02-04, 2026.
-
-
-## Jounées des Jeunes EDPistes (Without talk)
-   - **Location:** Bordeaux (France)
-   - **Date:** November 24-26, 2026.
-
-## Unstable: understanding the parabolic-parabolic Keller-Segel (Without talk)
-   - **Location:** Paris (France)
-   - **Date:** November 12-13, 2026.
-
-## Journée de rentrée du laboratoire AGM - CY Cergy Paris Université
-   - **Location:** Cergy-Pontoise (France)
-   - **Date:** October 12, 2026.
-
-
-
 ## [CJC-MA 2026: Congrès des Jeunes Chercheur.e.s en Mathématiques Appliquées](https://cjcma2026.sciencesconf.org/program?lang=fr)
    - **Location:** Champs-sur-Marne (France)
    - **Date:** March 2-4, 2026.
