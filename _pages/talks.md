@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /talks/
-title: CONFERENCES AND TALKS
+title: Conferences and talks
 nav: true
 nav_order: 5
 ---
