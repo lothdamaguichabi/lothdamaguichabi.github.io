@@ -35,7 +35,7 @@ nav_order: 5
    
 ## [International Conference on Recent Topics in Reaction-Diffusion Systems and Their Applications](https://mmc01.es.hokudai.ac.jp/ReaDiNet/) (Poster presentation)
    - **Location:** Hokkaido University, Sapporo-Japan  
-   - **Date:** October 20th - 24th, 2025   
+   - **Date:** October 20t - 24t, 2025   
 
 ## [Non-linear elliptic PDE in Hauts-de-France - fourth edition](https://4th-nlepde-hf.sciencesconf.org/) (without talk)
    - **Location:** Calais (France)
