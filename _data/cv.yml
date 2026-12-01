@@ -13,12 +13,12 @@
       institution: Université Sorbonne Paris Nord
       year: Current
       description:
-#        - Description 1.
-#        - Description 2.
-#        - title: Description 3.
-#          contents:
-#            - Sub-description 1.
-#            - Sub-description 2.
+    #        - Description 1.
+    #        - Description 2.
+    #        - title: Description 3.
+    #          contents:
+    #            - Sub-description 1.
+    #            - Sub-description 2.
     - title: Master 2 Mathématiques Fondamentales (Recherche)
       institution: Université Sorbonne Paris Nord
       year: 2022-2024
@@ -43,7 +43,6 @@
       description:
         - Description 1.
         - Description 2.
-
 
 - title: Academic Interests
   type: nested_list

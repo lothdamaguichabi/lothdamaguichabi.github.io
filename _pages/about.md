@@ -2,20 +2,18 @@
 layout: about
 title: About
 permalink: /
-subtitle: # <a href='#'>Université Sorbonne Paris Nord, LAGA</a>. 
+subtitle: # <a href='#'>Université Sorbonne Paris Nord, LAGA</a>.
 
 profile:
   align: right
   image: LDC.jpg
-  image_circular:  # crops the image to make it circular
-  
-     
-     
+  image_circular: # crops the image to make it circular
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
+
 I am a Postdoctoral Researcher at the "Laboratoire d’Analyse Géométrie et Modelisation" (AGM) in "CY Cergy Paris Université". My current research is part of the ERC Starting Grant project FloWAS and an ANR Chaire Professeur Junior, led by Charles Collot.
 
 I completed my PhD under the supervision of Philippe Souplet at the "Laboratoire d’Analyse Géométrie et Applications" (LAGA), in "Université Sorbonne Paris Nord" (USPN).
@@ -25,8 +23,6 @@ More specifically, I have investigated blow-up phenomena and Liouville-type prop
 
 See [my resume](/assets/pdf/CV-Loth-chabi.pdf) for more details.
 
-Address: 2, avenue Adolphe Chauvin 95302--Cergy-Pontoise CEDEX, France. 
-
+Address: 2, avenue Adolphe Chauvin 95302--Cergy-Pontoise CEDEX, France.
 
 Email: loth-damagui.chabi@cyu.fr
-
