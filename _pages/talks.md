@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-## Advances in Analysis in Nice
+## [Advances in Analysis in Nice](https://analysisnice26.sciencesconf.org/program/graphic/date/2026-12-03)
 
 - **Location:** Nice (France)
 - **Date:** December 02-04, 2026.
