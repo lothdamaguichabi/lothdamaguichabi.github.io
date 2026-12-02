@@ -11,12 +11,12 @@ nav_order: 5
 - **Location:** Nice (France)
 - **Date:** December 02-04, 2026.
 
-## Jounées des Jeunes EDPistes (Without talk)
+## [Jounées des Jeunes EDPistes](https://indico.math.cnrs.fr/event/16375/) (Without talk)
 
 - **Location:** Bordeaux (France)
 - **Date:** November 24-26, 2026.
 
-## Unstable: understanding the parabolic-parabolic Keller-Segel (Without talk)
+## [Unstable: understanding the parabolic-parabolic Keller-Segel](https://indico.math.cnrs.fr/event/17424/) (Without talk)
 
 - **Location:** Paris (France)
 - **Date:** November 12-13, 2026.
@@ -31,7 +31,7 @@ nav_order: 5
 - **Location:** Champs-sur-Marne (France)
 - **Date:** March 2-4, 2026.
 
-## Journée des doctorantes et doctorants du LAGA et département de mathématiques
+## [Journée des doctorantes et doctorants du LAGA et département de mathématiques](https://www.math.univ-paris13.fr/journee-des-doctorantes-et-doctorants-du-laga-et-departement-de-mathematiques-le-jeudi-19-02-2026/)
 
 - **Location:** Villetaneuse (France)
 - **Date:** February 19, 2026.
